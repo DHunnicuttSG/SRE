@@ -1,12 +1,12 @@
 # Derivatives Explained for Beginners
 
-This guide explains the concepts from Derivatives.pdf using simple language, real-world examples, and analogies. Assume you have never studied finance, investing, or derivatives before. 【1-2e64bb】
+This guide explains the concepts from Derivatives.pdf using simple language, real-world examples, and analogies. Assume you have never studied finance, investing, or derivatives before. 
 
 ---
 
 # What Are Derivatives?
 
-A derivative is a financial contract whose value comes from something else. 【1-2e64bb】
+A derivative is a financial contract whose value comes from something else. 
 
 ![EMBEDDEDIMAGE](placeholder-36)
 
@@ -24,7 +24,7 @@ Examples of underlying assets include:
 - Mortgages
 - Loans
 
-A derivative has value only because the underlying asset has value. 【1-2e64bb】
+A derivative has value only because the underlying asset has value. 
 
 ---
 
@@ -44,7 +44,7 @@ The ticket's value is derived from the event.
 
 A derivative works similarly.
 
-Its value comes from another asset. 【1-2e64bb】
+Its value comes from another asset. 
 
 ---
 
@@ -54,7 +54,7 @@ The presentation explains that derivatives are used mainly for:
 
 - Hedging
 - Risk management
-- Speculation 【1-2e64bb】
+- Speculation 
 
 ![EMBEDDEDIMAGE](placeholder-37)
 
@@ -62,7 +62,7 @@ The presentation explains that derivatives are used mainly for:
 
 ## Hedging
 
-Hedging means protecting yourself against risk. 【1-2e64bb】
+Hedging means protecting yourself against risk. 
 
 ### Insurance Analogy
 
@@ -107,7 +107,7 @@ Many derivative traders are speculating on future prices.
 
 ## Counterparty
 
-The other side of the trade. 【1-2e64bb】
+The other side of the trade. 
 
 ### House Sale Analogy
 
@@ -122,7 +122,7 @@ Every transaction requires someone on the other side.
 
 ## Strike Price
 
-The agreed-upon price in an option contract. 【1-2e64bb】
+The agreed-upon price in an option contract. 
 
 ### Car Purchase Analogy
 
@@ -136,7 +136,7 @@ $20,000 is the strike price.
 
 ## Expiry Date
 
-The date the contract ends. 【1-2e64bb】
+The date the contract ends. 
 
 ### Coupon Analogy
 
@@ -148,7 +148,7 @@ Derivative contracts have expiration dates too.
 
 ## Hedging
 
-Protection against unfavorable events. 【1-2e64bb】
+Protection against unfavorable events. 
 
 Again, think insurance.
 
@@ -164,7 +164,7 @@ The presentation introduces:
 - Option
 - Warrant
 
-【1-2e64bb】
+
 
 ![EMBEDDEDIMAGE](placeholder-39)
 
@@ -172,7 +172,7 @@ The presentation introduces:
 
 # 1. Forwards
 
-A forward is an agreement to buy or sell something in the future at a price agreed upon today. 【1-2e64bb】
+A forward is an agreement to buy or sell something in the future at a price agreed upon today. 
 
 ![EMBEDDEDIMAGE](placeholder-40)
 
@@ -218,7 +218,7 @@ Nobody worries about price changes.
 
 # Risk of Forwards
 
-The presentation notes that forwards are privately negotiated and expose both parties to credit risk. 【1-2e64bb】
+The presentation notes that forwards are privately negotiated and expose both parties to credit risk. 
 
 ## Handshake Analogy
 
@@ -236,7 +236,7 @@ That risk exists in forward contracts.
 
 # 2. Futures
 
-A future is essentially a standardized forward contract traded on an exchange. 【1-2e64bb】
+A future is essentially a standardized forward contract traded on an exchange. 
 
 ![EMBEDDEDIMAGE](placeholder-41)
 
@@ -260,7 +260,7 @@ This makes trading easier.
 
 # Why Are Futures Safer?
 
-The presentation explains that exchanges act as central counterparties. 【1-2e64bb】
+The presentation explains that exchanges act as central counterparties. 
 
 ## Escrow Analogy
 
@@ -283,13 +283,13 @@ The exchange performs a similar function.
 | Higher counterparty risk | Lower counterparty risk |
 | OTC market | Exchange market |
 
-【1-2e64bb】
+
 
 ---
 
 # 3. Options
 
-An option gives the buyer the right, but not the obligation, to buy or sell something in the future. 【1-2e64bb】
+An option gives the buyer the right, but not the obligation, to buy or sell something in the future. 
 
 ![EMBEDDEDIMAGE](placeholder-42)
 
@@ -326,7 +326,7 @@ That flexibility is the value of an option.
 
 # Call Option
 
-A call option gives the right to BUY. 【1-2e64bb】
+A call option gives the right to BUY. 
 
 ### House Analogy
 
@@ -354,7 +354,7 @@ Great deal.
 
 # Put Option
 
-A put option gives the right to SELL. 【1-2e64bb】
+A put option gives the right to SELL. 
 
 ### Used Car Analogy
 
@@ -376,7 +376,7 @@ This protects you from losses.
 
 # Option Premium
 
-The premium is the price paid for the option. 【1-2e64bb】
+The premium is the price paid for the option. 
 
 Think of it like:
 
@@ -436,13 +436,13 @@ Premium received.
 
 Potential losses can be significant.
 
-【1-2e64bb】
+
 
 ---
 
 # Google Call Option Example
 
-The presentation gives a practical example. 【1-2e64bb】
+The presentation gives a practical example. 
 
 ![EMBEDDEDIMAGE](placeholder-44)
 
@@ -490,7 +490,7 @@ making a profit after accounting for premium costs.
 
 # Black-Scholes Model
 
-The presentation introduces the Black-Scholes formula for option pricing. 【1-2e64bb】
+The presentation introduces the Black-Scholes formula for option pricing. 
 
 ![EMBEDDEDIMAGE](placeholder-45)
 
@@ -528,7 +528,7 @@ Black-Scholes considers multiple financial inputs.
 
 # What is Volatility?
 
-Volatility = how dramatically prices move. 【1-2e64bb】
+Volatility = how dramatically prices move. 
 
 ### Heart Monitor Analogy
 
@@ -548,7 +548,7 @@ The more unpredictable an asset is, the more valuable options usually become.
 
 # 4. Interest Rate Swaps (IRS)
 
-An Interest Rate Swap exchanges interest payment streams. 【1-2e64bb】
+An Interest Rate Swap exchanges interest payment streams. 
 
 ![EMBEDDEDIMAGE](placeholder-46)
 
@@ -574,7 +574,7 @@ This is the basic idea behind an interest rate swap.
 
 # Swap Legs
 
-Each stream of payments is called a leg. 【1-2e64bb】
+Each stream of payments is called a leg. 
 
 ![EMBEDDEDIMAGE](placeholder-47)
 
@@ -590,7 +590,7 @@ Payments change with interest rates.
 
 # Comparative Advantage in Swaps
 
-The presentation shows how two companies can borrow under different conditions and then swap payments to reduce costs. 【1-2e64bb】
+The presentation shows how two companies can borrow under different conditions and then swap payments to reduce costs. 
 
 ![EMBEDDEDIMAGE](placeholder-48)
 
@@ -612,7 +612,7 @@ Interest rate swaps use the same principle.
 
 # 5. Swaptions
 
-A swaption is an option to enter a swap in the future. 【1-2e64bb】
+A swaption is an option to enter a swap in the future. 
 
 ![EMBEDDEDIMAGE](placeholder-49)
 
@@ -642,7 +642,7 @@ Right to become the fixed-rate payer.
 
 Right to become the fixed-rate receiver.
 
-【1-2e64bb】
+
 
 You do not need to memorize this immediately.
 
@@ -654,7 +654,7 @@ Most beginners simply need to remember:
 
 # 6. Credit Default Swaps (CDS)
 
-A Credit Default Swap insures against default risk. 【1-2e64bb】
+A Credit Default Swap insures against default risk. 
 
 ![EMBEDDEDIMAGE](placeholder-51)
 
@@ -694,13 +694,13 @@ Provides protection.
 
 Seller compensates buyer.
 
-【1-2e64bb】
+
 
 ---
 
 # Why Banks Use CDS
 
-Banks can continue lending money while reducing risk. 【1-2e64bb】
+Banks can continue lending money while reducing risk. 
 
 ![EMBEDDEDIMAGE](placeholder-52)
 
@@ -718,7 +718,7 @@ The CDS is the umbrella.
 
 # Credit Events
 
-A CDS activates when a credit event occurs. 【1-2e64bb】
+A CDS activates when a credit event occurs. 
 
 ![EMBEDDEDIMAGE](placeholder-53)
 
@@ -734,7 +734,7 @@ Examples:
 
 # Mortgage-Backed Securities (MBS)
 
-An MBS is created by bundling many mortgages together and selling the resulting cash flows to investors. 【1-2e64bb】
+An MBS is created by bundling many mortgages together and selling the resulting cash flows to investors. 
 
 ![EMBEDDEDIMAGE](placeholder-54)
 
@@ -761,7 +761,7 @@ The presentation identifies:
 - Correlation risk
 - Liquidity risk
 
-【1-2e64bb】
+
 
 ### Example
 
@@ -771,7 +771,7 @@ If thousands of borrowers stop paying mortgages simultaneously, MBS investors ma
 
 # Principal-Agent Problem
 
-The presentation describes an important issue that contributed to the 2008 crisis. 【1-2e64bb】
+The presentation describes an important issue that contributed to the 2008 crisis. 
 
 ![EMBEDDEDIMAGE](placeholder-55)
 
@@ -793,7 +793,7 @@ The risk was transferred elsewhere.
 
 # MBS and the 2008 Financial Crisis
 
-The presentation explains how falling home prices triggered widespread mortgage defaults. 【1-2e64bb】
+The presentation explains how falling home prices triggered widespread mortgage defaults. 
 
 ![EMBEDDEDIMAGE](placeholder-56)
 
@@ -819,7 +819,7 @@ ABS are similar to MBS but can be backed by many types of assets, including:
 - Royalties
 - Leases
 
-【1-2e64bb】
+
 
 ---
 
@@ -835,7 +835,7 @@ ABS work similarly.
 
 # Securitization
 
-Securitization means turning collections of loans into tradable investments. 【1-2e64bb】
+Securitization means turning collections of loans into tradable investments. 
 
 ### Bakery Analogy
 
@@ -855,13 +855,13 @@ Securitization bundles many loans into one investment product.
 
 # Collateralized Debt Obligations (CDOs)
 
-CDOs are complex securities created by pooling debt and splitting it into pieces called tranches. 【1-2e64bb】
+CDOs are complex securities created by pooling debt and splitting it into pieces called tranches. 
 
 ---
 
 # What is a Tranche?
 
-A tranche is a slice of a larger investment. 【1-2e64bb】
+A tranche is a slice of a larger investment. 
 
 ---
 
@@ -895,7 +895,7 @@ That slice is a tranche.
 - Higher risk
 - Higher return
 
-【1-2e64bb】
+
 
 ---
 
@@ -924,4 +924,4 @@ That slice is a tranche.
 
 # One-Sentence Summary
 
-Derivatives are financial contracts whose value comes from something else, and they are used to manage risk, transfer risk, speculate on future prices, and create investment products built from loans, mortgages, interest rates, currencies, and other financial assets. 【1-2e64bb】
+Derivatives are financial contracts whose value comes from something else, and they are used to manage risk, transfer risk, speculate on future prices, and create investment products built from loans, mortgages, interest rates, currencies, and other financial assets. 

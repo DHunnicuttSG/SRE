@@ -1,12 +1,12 @@
 # Currency and Foreign Exchange (FX) Explained for Beginners
 
-This guide explains the concepts from Currency and Foreign Exchange.pdf using simple language, everyday examples, and analogies. Assume you have never studied currencies, forex, or trading before. 【1-7dd613】
+This guide explains the concepts from Currency and Foreign Exchange.pdf using simple language, everyday examples, and analogies. Assume you have never studied currencies, forex, or trading before.
 
 ---
 
 # What is Foreign Exchange (FX)?
 
-Foreign Exchange (FX), also called **Forex**, is the marketplace where different currencies are bought and sold. 【1-7dd613】
+Foreign Exchange (FX), also called **Forex**, is the marketplace where different currencies are bought and sold. 
 
 ![EMBEDDEDIMAGE](placeholder-27)
 
@@ -45,13 +45,13 @@ Examples:
 | Switzerland | Swiss Franc (CHF) |
 | Canada | Canadian Dollar (CAD) |
 
-Because countries use different currencies, businesses and individuals constantly need to exchange money. 【1-7dd613】
+Because countries use different currencies, businesses and individuals constantly need to exchange money. 
 
 ---
 
 # How Big Is the FX Market?
 
-The presentation explains that FX is the largest and most liquid financial market in the world, with trillions of dollars traded every day. 【1-7dd613】
+The presentation explains that FX is the largest and most liquid financial market in the world, with trillions of dollars traded every day. 
 
 ## Farmer's Market Analogy
 
@@ -74,7 +74,6 @@ Liquidity means:
 
 > How easy it is to buy or sell something quickly without significantly changing its price.
 
-【1-7dd613】
 
 ## Water Analogy
 
@@ -100,7 +99,6 @@ The presentation states that FX trading operates almost 24 hours a day from Sund
 - Europe
 - United States
 
-【1-7dd613】
 
 ## Relay Race Analogy
 
@@ -127,7 +125,6 @@ Unlike stock exchanges that may have physical trading locations, FX operates thr
 - Financial institutions
 - Traders
 
-【1-7dd613】
 
 ## Internet Analogy
 
@@ -145,7 +142,7 @@ The market exists because participants are connected electronically.
 
 # Currency Trading Happens in Pairs
 
-Currencies are always traded in pairs. 【1-7dd613】
+Currencies are always traded in pairs. 
 
 ![EMBEDDEDIMAGE](placeholder-28)
 
@@ -204,7 +201,7 @@ Then:
 
 # What is a Spot Trade?
 
-The presentation explains that the **spot market** is where currencies are traded for immediate delivery. 【1-7dd613】
+The presentation explains that the **spot market** is where currencies are traded for immediate delivery. 
 
 ## Grocery Store Analogy
 
@@ -222,7 +219,7 @@ The exchange happens immediately.
 
 # What Does T+2 Mean?
 
-Most FX spot trades settle on a T+2 basis. 【1-7dd613】
+Most FX spot trades settle on a T+2 basis. 
 
 T = Trade Date
 
@@ -246,7 +243,7 @@ Settlement works similarly.
 
 # What Are Lots?
 
-Currencies are traded in predetermined sizes called lots. 【1-7dd613】
+Currencies are traded in predetermined sizes called lots. 
 
 ### Micro Lot
 
@@ -286,7 +283,7 @@ Lots are simply standard trade sizes.
 
 # What is a Base Currency?
 
-The presentation states that the base currency is the currency in which your account is funded. 【1-7dd613】
+The presentation states that the base currency is the currency in which your account is funded. 
 
 ## Wallet Analogy
 
@@ -300,7 +297,7 @@ Everything else is being compared against USD.
 
 # Why Is FX Trading Difficult?
 
-The presentation explains that stock traders analyze companies, whereas FX traders often must evaluate entire countries. 【1-7dd613】
+The presentation explains that stock traders analyze companies, whereas FX traders often must evaluate entire countries. 
 
 ![EMBEDDEDIMAGE](placeholder-29)
 
@@ -316,7 +313,7 @@ Currency traders are effectively evaluating the economic health of entire countr
 
 # Economic Data That Moves FX Markets
 
-The presentation lists several economic reports that traders watch. 【1-7dd613】
+The presentation lists several economic reports that traders watch. 
 
 ### Non-Farm Payrolls (NFP)
 
@@ -357,7 +354,7 @@ Traders examine economic indicators to assess a country's economic health.
 
 # Interest Rates Matter
 
-The presentation notes that comments from central bank leaders can move markets significantly. 【1-7dd613】
+The presentation notes that comments from central bank leaders can move markets significantly. 
 
 ## Savings Account Analogy
 
@@ -393,7 +390,7 @@ FX trading occurs electronically through platforms and institutions such as:
 - Morgan Stanley
 - BAML
 
-【1-7dd613】
+
 
 ![EMBEDDEDIMAGE](placeholder-30)
 
@@ -419,7 +416,7 @@ Interest Rate Parity is the relationship between:
 - Exchange rates
 - Forward exchange rates
 
-【1-7dd613】
+
 
 ![EMBEDDEDIMAGE](placeholder-31)
 
@@ -445,7 +442,7 @@ Interest Rate Parity helps explain why those opportunities generally disappear.
 
 # What is a Forward Contract?
 
-A forward contract locks in an exchange rate today for a transaction that will occur in the future. 【1-7dd613】
+A forward contract locks in an exchange rate today for a transaction that will occur in the future. 
 
 ## Pizza Delivery Analogy
 
@@ -468,7 +465,7 @@ An FX Swap combines:
 1. An immediate currency exchange
 2. A future exchange back
 
-【1-7dd613】
+
 
 ![EMBEDDEDIMAGE](placeholder-32)
 
@@ -490,7 +487,7 @@ Currencies are exchanged now and exchanged back later.
 
 # Why Use FX Swaps?
 
-The presentation notes that FX swaps are commonly used to reduce exchange rate risk. 【1-7dd613】
+The presentation notes that FX swaps are commonly used to reduce exchange rate risk. 
 
 ## Vacation Analogy
 
@@ -512,7 +509,7 @@ A Currency Swap (Cross-Currency Swap) involves:
 - Ongoing interest payments
 - Return of principal later
 
-【1-7dd613】
+
 
 ![EMBEDDEDIMAGE](placeholder-33)
 
@@ -536,7 +533,7 @@ Currency swaps work similarly, but across different currencies.
 
 # FX Swap vs Currency Swap
 
-The presentation provides important differences. 【1-7dd613】
+The presentation provides important differences. 
 
 ![EMBEDDEDIMAGE](placeholder-34)
 
@@ -551,7 +548,7 @@ The presentation provides important differences. 【1-7dd613】
 
 # Exchange Rate Pass-Through
 
-Exchange Rate Pass-Through measures how changes in exchange rates affect prices of imported and exported goods. 【1-7dd613】
+Exchange Rate Pass-Through measures how changes in exchange rates affect prices of imported and exported goods. 
 
 ![EMBEDDEDIMAGE](placeholder-35)
 
@@ -576,7 +573,7 @@ As a result:
 - Exchange rate changes may be 20%
 - Car prices may rise only 14%
 
-This is called partial pass-through. 【1-7dd613】
+This is called partial pass-through. 
 
 ---
 
@@ -622,4 +619,4 @@ The same idea applies to exchange-rate pass-through.
 
 # One-Sentence Summary
 
-Foreign Exchange (FX) is the global marketplace where currencies are traded, and banks, businesses, investors, and governments use tools such as forwards, FX swaps, and currency swaps to manage the risks created by constantly changing exchange rates. 【1-7dd613】
+Foreign Exchange (FX) is the global marketplace where currencies are traded, and banks, businesses, investors, and governments use tools such as forwards, FX swaps, and currency swaps to manage the risks created by constantly changing exchange rates. 

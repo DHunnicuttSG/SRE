@@ -1,12 +1,12 @@
 # Equity Trading Explained for Beginners
 
-This guide explains the concepts from Equity Trading.pdf using simple language, real-world examples, and analogies. Assume you know absolutely nothing about stocks, stock markets, or trading. 【1-8330ff】
+This guide explains the concepts from Equity Trading.pdf using simple language, real-world examples, and analogies. Assume you know absolutely nothing about stocks, stock markets, or trading. 
 
 ---
 
 # What is Equity?
 
-"Equity" means ownership in a company. 【1-8330ff】
+"Equity" means ownership in a company. 
 
 When you buy a share of stock, you become a partial owner of that company.
 
@@ -40,7 +40,7 @@ Stocks work exactly like this.
 
 # What is Equity Trading?
 
-Equity trading is the buying and selling of company ownership shares. 【1-8330ff】
+Equity trading is the buying and selling of company ownership shares. 
 
 ![EMBEDDEDIMAGE](placeholder-71)
 
@@ -54,7 +54,7 @@ People buy shares because they believe:
 
 # Private vs Public Companies
 
-The presentation explains the journey from a private company to a public company. 【1-8330ff】
+The presentation explains the journey from a private company to a public company. 
 
 ![EMBEDDEDIMAGE](placeholder-72)
 
@@ -92,7 +92,7 @@ IPO stands for:
 
 **Initial Public Offering**
 
-This is the first time company shares are sold to the public. 【1-8330ff】
+This is the first time company shares are sold to the public. 
 
 ---
 
@@ -116,7 +116,7 @@ That first sale is the IPO.
 
 # Shares
 
-A share represents one unit of ownership in a company. 【1-8330ff】
+A share represents one unit of ownership in a company. 
 
 The more shares you own:
 
@@ -128,7 +128,7 @@ The more shares you own:
 
 # Market Capitalization (Market Cap)
 
-Market Cap represents the total value of a company. 【1-8330ff】
+Market Cap represents the total value of a company. 
 
 ![EMBEDDEDIMAGE](placeholder-73)
 
@@ -187,7 +187,7 @@ Market cap works the same way.
 
 # Outstanding Shares
 
-Outstanding shares are all shares that the company has issued to investors. 【1-8330ff】
+Outstanding shares are all shares that the company has issued to investors. 
 
 Think of them as all ownership pieces currently in existence.
 
@@ -195,7 +195,7 @@ Think of them as all ownership pieces currently in existence.
 
 # Floating Stock
 
-Floating stock refers to shares available for public trading. 【1-8330ff】
+Floating stock refers to shares available for public trading. 
 
 Not every share is always available for sale.
 
@@ -229,7 +229,7 @@ Companies are often grouped by size.
 | Mid Cap | Medium-sized companies |
 | Small Cap | Smaller companies |
 
-【1-8330ff】
+
 
 Examples of large-cap companies include global blue-chip firms.
 
@@ -237,7 +237,7 @@ Examples of large-cap companies include global blue-chip firms.
 
 # Dividends
 
-A dividend is money distributed by a company to its shareholders. 【1-8330ff】
+A dividend is money distributed by a company to its shareholders. 
 
 ![EMBEDDEDIMAGE](placeholder-74)
 
@@ -283,7 +283,7 @@ you receive:
 500 × $0.77 = $385
 ```
 
-【1-8330ff】
+
 
 ---
 
@@ -291,7 +291,7 @@ you receive:
 
 Some companies earn more money than they need.
 
-Instead of keeping all profits, they return part of those profits to investors. 【1-8330ff】
+Instead of keeping all profits, they return part of those profits to investors. 
 
 ---
 
@@ -313,7 +313,7 @@ That distribution is a dividend.
 
 # Share Classes
 
-Not all shares are identical. 【1-8330ff】
+Not all shares are identical. 
 
 ![EMBEDDEDIMAGE](placeholder-75)
 
@@ -337,7 +337,7 @@ Usually provide:
 - Voting rights
 - Dividend eligibility
 
-【1-8330ff】
+
 
 ---
 
@@ -349,7 +349,7 @@ Typically:
 - Have fixed dividends
 - May lack voting rights
 
-【1-8330ff】
+
 
 ---
 
@@ -367,7 +367,7 @@ Preferred shareholders receive priority before ordinary shareholders.
 
 # Google Share Classes
 
-The presentation uses Google as an example. 【1-8330ff】
+The presentation uses Google as an example. 
 
 ![EMBEDDEDIMAGE](placeholder-76)
 
@@ -382,7 +382,7 @@ Founders sometimes retain greater voting control despite owning fewer shares.
 
 # IPO Example: Snapchat
 
-The presentation includes Snapchat's IPO. 【1-8330ff】
+The presentation includes Snapchat's IPO. 
 
 ![EMBEDDEDIMAGE](placeholder-77)
 
@@ -398,7 +398,7 @@ This demonstrates how public stock prices can move dramatically immediately afte
 
 # Stock Exchanges
 
-Stock exchanges are marketplaces where shares are bought and sold. 【1-8330ff】
+Stock exchanges are marketplaces where shares are bought and sold. 
 
 ![EMBEDDEDIMAGE](placeholder-78)
 
@@ -423,7 +423,7 @@ The presentation mentions:
 - NYSE (New York Stock Exchange)
 - Nasdaq
 
-【1-8330ff】
+
 
 ---
 
@@ -452,7 +452,7 @@ Buy Low
 Sell High
 ```
 
-【1-8330ff】
+
 
 ![EMBEDDEDIMAGE](placeholder-79)
 
@@ -484,7 +484,7 @@ That is the basic goal of investing.
 
 # Bull Market
 
-A bull market is a period when prices are rising. 【1-8330ff】
+A bull market is a period when prices are rising. 
 
 ---
 
@@ -500,7 +500,7 @@ People are optimistic.
 
 # Bear Market
 
-A bear market is a period when prices are falling. 【1-8330ff】
+A bear market is a period when prices are falling. 
 
 ---
 
@@ -516,7 +516,7 @@ People become cautious or fearful.
 
 # Why Invest in Stocks?
 
-The presentation gives several reasons. 【1-8330ff】
+The presentation gives several reasons. 
 
 ![EMBEDDEDIMAGE](placeholder-80)
 
@@ -548,7 +548,7 @@ Ability to vote on important company decisions.
 
 # Market Participants
 
-The equity market contains many participants. 【1-8330ff】
+The equity market contains many participants. 
 
 ![EMBEDDEDIMAGE](placeholder-81)
 
@@ -598,7 +598,7 @@ Market makers try to keep stocks available for trading.
 
 # Market Indexes
 
-A market index measures the performance of a group of stocks. 【1-8330ff】
+A market index measures the performance of a group of stocks. 
 
 ![EMBEDDEDIMAGE](placeholder-82)
 
@@ -622,7 +622,7 @@ The presentation includes examples such as:
 - S&P indexes
 - OMX Stockholm indexes
 
-【1-8330ff】
+
 
 ![EMBEDDEDIMAGE](placeholder-83)
 
@@ -634,7 +634,7 @@ ETF stands for:
 
 **Exchange Traded Fund**
 
-The presentation describes ETFs as collections of securities packaged into one tradable product. 【1-8330ff】
+The presentation describes ETFs as collections of securities packaged into one tradable product. 
 
 ---
 
@@ -656,7 +656,7 @@ One purchase gives exposure to many investments.
 
 # American Depositary Receipts (ADRs)
 
-ADRs allow investors to invest in foreign companies through U.S. exchanges. 【1-8330ff】
+ADRs allow investors to invest in foreign companies through U.S. exchanges. 
 
 ![EMBEDDEDIMAGE](placeholder-84)
 
@@ -674,7 +674,7 @@ ADRs make foreign stocks easier for U.S. investors to access.
 
 # Market Crashes
 
-The presentation highlights several major market crashes. 【1-8330ff】
+The presentation highlights several major market crashes. 
 
 ![EMBEDDEDIMAGE](placeholder-85)
 
@@ -690,7 +690,7 @@ Examples include:
 
 # Circuit Breakers
 
-Circuit breakers temporarily stop trading during severe market declines. 【1-8330ff】
+Circuit breakers temporarily stop trading during severe market declines. 
 
 ![EMBEDDEDIMAGE](placeholder-86)
 
@@ -708,7 +708,7 @@ They give investors time to think rather than panic.
 
 # Trading Infrastructure
 
-A trade involves more than simply pressing a button. 【1-8330ff】
+A trade involves more than simply pressing a button. 
 
 ![EMBEDDEDIMAGE](placeholder-87)
 
@@ -738,7 +738,7 @@ Stock trading also requires multiple systems working together.
 
 # Data Used in Trading
 
-Many types of data support equity trading. 【1-8330ff】
+Many types of data support equity trading. 
 
 ![EMBEDDEDIMAGE](placeholder-88)
 
@@ -756,7 +756,7 @@ Examples include:
 
 # Stock Identifiers
 
-Stocks have multiple identifiers. 【1-8330ff】
+Stocks have multiple identifiers. 
 
 ![EMBEDDEDIMAGE](placeholder-89)
 
@@ -787,7 +787,7 @@ Stocks likewise have multiple identifiers across different systems.
 
 # Types of Equity Trading
 
-The presentation identifies two broad styles. 【1-8330ff】
+The presentation identifies two broad styles. 
 
 ![EMBEDDEDIMAGE](placeholder-90)
 
@@ -831,7 +831,7 @@ Negotiate a price for a house.
 
 # A Trading Day
 
-The presentation describes the phases of a trading day. 【1-8330ff】
+The presentation describes the phases of a trading day. 
 
 ![EMBEDDEDIMAGE](placeholder-91)
 
@@ -873,7 +873,7 @@ Final transactions before closing.
 
 # Order Types
 
-Different instructions tell the exchange how to execute trades. 【1-8330ff】
+Different instructions tell the exchange how to execute trades. 
 
 ![EMBEDDEDIMAGE](placeholder-92)
 
@@ -920,7 +920,7 @@ Either:
 
 # What is an Order Book?
 
-An order book displays current buy and sell orders. 【1-8330ff】
+An order book displays current buy and sell orders. 
 
 ![EMBEDDEDIMAGE](placeholder-93)
 
@@ -936,7 +936,7 @@ Highest price buyers are willing to pay.
 
 Lowest price sellers are willing to accept.
 
-【1-8330ff】
+
 
 ---
 
@@ -968,7 +968,7 @@ is the spread.
 
 Spread = Ask Price - Bid Price
 
-【1-8330ff】
+
 
 Smaller spreads typically indicate a more liquid market.
 
@@ -976,7 +976,7 @@ Smaller spreads typically indicate a more liquid market.
 
 # Liquidity
 
-Liquidity measures how easily an asset can be converted into cash. 【1-8330ff】
+Liquidity measures how easily an asset can be converted into cash. 
 
 ## Water Analogy
 
@@ -1014,4 +1014,4 @@ Real estate usually has lower liquidity because selling takes longer.
 
 # One-Sentence Summary
 
-Equity trading is the buying and selling of ownership in companies, where investors use stock exchanges, trading systems, and different order types to invest, speculate, earn dividends, and profit from changes in stock prices. 【1-8330ff】
+Equity trading is the buying and selling of ownership in companies, where investors use stock exchanges, trading systems, and different order types to invest, speculate, earn dividends, and profit from changes in stock prices. 

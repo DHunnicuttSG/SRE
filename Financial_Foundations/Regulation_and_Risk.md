@@ -1,6 +1,6 @@
 # Regulation and Risk Explained for Beginners
 
-This guide explains the concepts from Regulation and Risk.pdf using simple language, real-world examples, and analogies. 【1-76ae2f】
+This guide explains the concepts from Regulation and Risk.pdf using simple language, real-world examples, and analogies. 
 
 ---
 
@@ -19,13 +19,13 @@ The financial world is similar.
 
 Banks and investment firms make money by taking risks. Without rules, some firms might take excessive risks, causing losses for customers, businesses, and even entire economies.
 
-**Financial regulation exists to keep the financial system safe and stable.** 【1-76ae2f】
+**Financial regulation exists to keep the financial system safe and stable.** 
 
 ---
 
 # 1. What is Regulation?
 
-**Regulation = Rules created and enforced by authorities.** 【1-76ae2f】
+**Regulation = Rules created and enforced by authorities.** 
 
 ## Football Analogy
 
@@ -51,7 +51,7 @@ Examples of financial regulators include:
 - Bank of England (BoE)
 - ECB
 - EBA
-- ESMA 【1-76ae2f】
+- ESMA 
 
 ## School Analogy
 
@@ -78,7 +78,7 @@ Regulators aim to:
 - Protect investors
 - Promote fair markets
 - Maintain economic stability
-- Encourage competition 【1-76ae2f】
+- Encourage competition 
 
 ## Water Supply Analogy
 
@@ -109,7 +109,7 @@ The presentation discusses regulations covering:
 - Stress testing
 - Holding capital
 - Protecting investors
-- Monitoring trading activity 【1-76ae2f】
+- Monitoring trading activity 
 
 ## Airline Analogy
 
@@ -131,7 +131,7 @@ Regulation can range from:
 1. No regulation
 2. Industry self-regulation
 3. Government oversight
-4. Strict regulatory control 【1-76ae2f】
+4. Strict regulatory control 
 
 ## Playground Analogy
 
@@ -164,7 +164,7 @@ Banks often face multiple regulators:
 - Local
 - National
 - Regional
-- International 【1-76ae2f】
+- International 
 
 ## Driving Analogy
 
@@ -200,7 +200,7 @@ Banks perform this type of assessment every day.
 
 # 8. Value at Risk (VaR)
 
-Value at Risk (VaR) estimates potential losses over a specific time period at a specific confidence level. 【1-76ae2f】
+Value at Risk (VaR) estimates potential losses over a specific time period at a specific confidence level. 
 
 ## Weather Forecast Analogy
 
@@ -233,7 +233,7 @@ VaR does **not** tell you the worst possible loss.
 
 # 9. Credit Risk
 
-Credit risk is the risk that a borrower cannot repay money owed. 【1-76ae2f】
+Credit risk is the risk that a borrower cannot repay money owed. 
 
 ## Family Loan Analogy
 
@@ -262,7 +262,7 @@ Major rating agencies include:
 
 - Moody's
 - S&P
-- Fitch 【1-76ae2f】
+- Fitch 
 
 ## Amazon Review Analogy
 
@@ -303,7 +303,7 @@ The presentation introduces three important financial statements:
 
 1. Income Statement
 2. Balance Sheet
-3. Cash Flow Statement 【1-76ae2f】
+3. Cash Flow Statement 
 
 ---
 
@@ -403,13 +403,13 @@ Stands for:
 
 **Earnings Before Interest, Taxes, Depreciation, and Amortization**
 
-This metric focuses on the core operations of a business. 【1-76ae2f】
+This metric focuses on the core operations of a business. 
 
 ---
 
 # 13. Depreciation
 
-Depreciation is the reduction in an asset's value over time. 【1-76ae2f】
+Depreciation is the reduction in an asset's value over time. 
 
 ## Car Analogy
 
@@ -440,7 +440,7 @@ Annual depreciation:
 = £150 per year
 ```
 
-This spreads the cost of the laptop over its useful life. 【1-76ae2f】
+This spreads the cost of the laptop over its useful life. 
 
 ---
 
@@ -452,7 +452,7 @@ The presentation defines:
 EPS = Net Income / Outstanding Shares
 ```
 
-【1-76ae2f】
+
 
 ## Pizza Analogy
 
@@ -481,7 +481,7 @@ The presentation defines:
 P/E = Share Price / Earnings Per Share
 ```
 
-【1-76ae2f】
+
 
 ## Rental Property Analogy
 
@@ -516,7 +516,7 @@ The presentation defines:
 ROI = Profit from Investment / Cost of Investment
 ```
 
-【1-76ae2f】
+
 
 ## Example
 
@@ -560,7 +560,7 @@ A very good return.
 
 # 17. Basel Committee
 
-The Basel Committee develops international banking standards that improve financial stability. 【1-76ae2f】
+The Basel Committee develops international banking standards that improve financial stability. 
 
 ## FIFA Analogy
 
@@ -574,7 +574,7 @@ The Basel framework plays a similar role in banking regulation.
 
 # 18. Capital Adequacy
 
-Capital adequacy measures whether a bank has enough capital to absorb losses. 【1-76ae2f】
+Capital adequacy measures whether a bank has enough capital to absorb losses. 
 
 ## Emergency Savings Analogy
 
@@ -595,7 +595,7 @@ These reserves are called **capital**.
 
 # 19. Basel I
 
-Basel I required banks to maintain minimum capital equal to 8% of risk-weighted assets. 【1-76ae2f】
+Basel I required banks to maintain minimum capital equal to 8% of risk-weighted assets. 
 
 ## Grocery Bag Analogy
 
@@ -628,7 +628,7 @@ The presentation identifies several weaknesses:
 - Too simplistic
 - Limited treatment of diversification
 - Limited treatment of market risk
-- Difficulty handling complex financial products 【1-76ae2f】
+- Difficulty handling complex financial products 
 
 ## School Grading Analogy
 
@@ -649,7 +649,7 @@ The presentation discusses:
 
 - Standardized Approach
 - Foundation Internal Ratings-Based (IRB) Approach
-- Advanced Internal Ratings-Based (IRB) Approach 【1-76ae2f】
+- Advanced Internal Ratings-Based (IRB) Approach 
 
 ## Driver Insurance Analogy
 
@@ -678,7 +678,7 @@ The presentation highlights several Basel III requirements:
 - Capital buffers
 - Leverage ratio
 - Liquidity Coverage Ratio (LCR)
-- Net Stable Funding Ratio (NSFR) 【1-76ae2f】
+- Net Stable Funding Ratio (NSFR) 
 
 ## Household Analogy
 
@@ -695,7 +695,7 @@ Basel III asks banks to operate in a similarly responsible manner.
 
 # 23. Money Laundering
 
-Money laundering is the process of making illegally obtained money appear legitimate. 【1-76ae2f】
+Money laundering is the process of making illegally obtained money appear legitimate. 
 
 ## Dirty Clothes Analogy
 
@@ -713,7 +713,7 @@ Money laundering attempts to "clean" illegal funds.
 
 ## Layering
 
-The presentation specifically mentions **Layering**. 【1-76ae2f】
+The presentation specifically mentions **Layering**. 
 
 Layering involves moving money through multiple transactions to make its origin difficult to trace.
 
@@ -734,7 +734,7 @@ The presentation concludes with concepts such as:
 - Controls
 - Monitoring
 - Procedures
-- Compliance checks 【1-76ae2f】
+- Compliance checks 
 
 ## Security Guard Analogy
 
@@ -777,4 +777,4 @@ If you remember only a few concepts, remember these:
 
 # One-Sentence Summary
 
-Banks make money by taking risks, and financial regulation exists to make sure those risks do not become so large that they threaten customers, investors, or the wider economy. 【1-76ae2f】
+Banks make money by taking risks, and financial regulation exists to make sure those risks do not become so large that they threaten customers, investors, or the wider economy. 

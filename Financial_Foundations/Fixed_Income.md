@@ -1,12 +1,12 @@
 # Fixed Income Explained for Beginners
 
-This guide explains the concepts from Fixed Income.pdf using simple language, real-world examples, and analogies. Assume you know absolutely nothing about bonds, debt products, or fixed income investing. 【1-774882】
+This guide explains the concepts from Fixed Income.pdf using simple language, real-world examples, and analogies. Assume you know absolutely nothing about bonds, debt products, or fixed income investing. 
 
 ---
 
 # What Does "Fixed Income" Mean?
 
-Fixed income refers to investments that make regular payments to investors. These payments are usually predictable and often come in the form of interest. 【1-774882】
+Fixed income refers to investments that make regular payments to investors. These payments are usually predictable and often come in the form of interest. 
 
 ![EMBEDDEDIMAGE](placeholder-57)
 
@@ -41,7 +41,7 @@ Your friend is the borrower.
 
 # Debt Products
 
-The presentation begins by explaining traditional lending. 【1-774882】
+The presentation begins by explaining traditional lending. 
 
 ![EMBEDDEDIMAGE](placeholder-58)
 
@@ -66,7 +66,7 @@ Borrower repays:
 
 # What is a Bond?
 
-A bond is simply a loan packaged as an investment product. 【1-774882】
+A bond is simply a loan packaged as an investment product. 
 
 Instead of borrowing money from one person, companies and governments borrow from thousands of investors.
 
@@ -104,13 +104,13 @@ Over time the company pays interest and eventually repays the original amount.
 | Coupon | Interest payment |
 | Maturity | Date principal is repaid |
 
-【1-774882】
+
 
 ---
 
 # What is a Coupon?
 
-A coupon is the regular interest payment made to bond holders. 【1-774882】
+A coupon is the regular interest payment made to bond holders. 
 
 ![EMBEDDEDIMAGE](placeholder-59)
 
@@ -130,7 +130,7 @@ Investors receive regular payments from the issuer.
 
 # Types of Coupons
 
-The presentation describes three major coupon structures. 【1-774882】
+The presentation describes three major coupon structures. 
 
 ---
 
@@ -210,7 +210,7 @@ $100
 
 # Short-Term Debt
 
-The presentation introduces Commercial Paper and Treasury Bills. 【1-774882】
+The presentation introduces Commercial Paper and Treasury Bills. 
 
 ![EMBEDDEDIMAGE](placeholder-60)
 
@@ -226,7 +226,7 @@ Characteristics:
 - Issued by large companies
 - Unsecured
 
-【1-774882】
+
 
 ---
 
@@ -244,7 +244,7 @@ Commercial paper serves a similar purpose for corporations.
 
 # Treasury Bills (T-Bills)
 
-Treasury Bills are short-term debt issued by the U.S. Government. 【1-774882】
+Treasury Bills are short-term debt issued by the U.S. Government. 
 
 Characteristics:
 
@@ -283,7 +283,7 @@ T-Bills work in a similar way.
 
 # Repos (Repurchase Agreements)
 
-A Repo is a short-term borrowing arrangement. 【1-774882】
+A Repo is a short-term borrowing arrangement. 
 
 ![EMBEDDEDIMAGE](placeholder-61)
 
@@ -327,7 +327,7 @@ The securities act as collateral.
 
 # Why Do People Invest in Bonds?
 
-The presentation identifies several reasons. 【1-774882】
+The presentation identifies several reasons. 
 
 ![EMBEDDEDIMAGE](placeholder-62)
 
@@ -371,7 +371,7 @@ Income is much more predictable.
 
 # Types of Bonds
 
-The presentation discusses several bond categories. 【1-774882】
+The presentation discusses several bond categories. 
 
 ![EMBEDDEDIMAGE](placeholder-63)
 
@@ -398,7 +398,7 @@ Governments are generally viewed similarly.
 
 # Perpetual Bonds
 
-No maturity date. 【1-774882】
+No maturity date. 
 
 The investor receives interest payments indefinitely.
 
@@ -420,7 +420,7 @@ That resembles a perpetual bond.
 
 # Callable Bonds
 
-The issuer can repay the bond early. 【1-774882】
+The issuer can repay the bond early. 
 
 ---
 
@@ -436,7 +436,7 @@ Callable bond issuers can do something similar.
 
 # Convertible Bonds
 
-Can be converted into company stock. 【1-774882】
+Can be converted into company stock. 
 
 ---
 
@@ -456,7 +456,7 @@ Convertible bonds provide similar flexibility.
 
 # Subordinated Bonds
 
-Subordinated bonds are lower priority during bankruptcy and therefore often pay higher interest. 【1-774882】
+Subordinated bonds are lower priority during bankruptcy and therefore often pay higher interest. 
 
 ---
 
@@ -482,7 +482,7 @@ One of the most important concepts in finance.
 
 The presentation explains:
 
-> Bond prices and interest rates move in opposite directions. 【1-774882】
+> Bond prices and interest rates move in opposite directions. 
 
 ---
 
@@ -519,13 +519,13 @@ Its market price drops.
 | Go Up | Go Down |
 | Go Down | Go Up |
 
-【1-774882】
+
 
 ---
 
 # Duration
 
-Duration measures how sensitive a bond is to interest rate changes. 【1-774882】
+Duration measures how sensitive a bond is to interest rate changes. 
 
 ![EMBEDDEDIMAGE](placeholder-65)
 
@@ -565,13 +565,13 @@ Approximate bond price move:
 -5%
 ```
 
-【1-774882】
+
 
 ---
 
 # Yield
 
-Yield measures the return on a bond investment. 【1-774882】
+Yield measures the return on a bond investment. 
 
 ![EMBEDDEDIMAGE](placeholder-66)
 
@@ -622,7 +622,7 @@ Yield:
 4.2%
 ```
 
-Yield falls because investors paid more for the same income. 【1-774882】
+Yield falls because investors paid more for the same income. 
 
 ---
 
@@ -640,7 +640,7 @@ Cheaper bonds produce higher yields.
 
 # Bond Ratings
 
-Credit ratings help investors understand risk. 【1-774882】
+Credit ratings help investors understand risk. 
 
 ![EMBEDDEDIMAGE](placeholder-67)
 
@@ -683,13 +683,13 @@ Potentially higher returns.
 
 Greater chance of default.
 
-【1-774882】
+
 
 ---
 
 # Sovereign Debt
 
-Sovereign debt is money borrowed by a government. 【1-774882】
+Sovereign debt is money borrowed by a government. 
 
 ![EMBEDDEDIMAGE](placeholder-68)
 
@@ -716,7 +716,7 @@ Municipal bonds are issued by:
 - Counties
 - Government agencies
 
-【1-774882】
+
 
 ![EMBEDDEDIMAGE](placeholder-69)
 
@@ -736,7 +736,7 @@ The city may issue municipal bonds to raise the money.
 
 # Bond Marketplace
 
-The presentation explains how bonds are bought and sold. 【1-774882】
+The presentation explains how bonds are bought and sold. 
 
 ![EMBEDDEDIMAGE](placeholder-70)
 
@@ -770,7 +770,7 @@ Investment banks often:
 - Underwrite bonds
 - Sell bonds to investors
 
-【1-774882】
+
 
 ---
 
@@ -799,4 +799,4 @@ Investment banks often:
 
 # One-Sentence Summary
 
-Fixed income is the world of lending money to governments and companies through bonds and debt products, where investors earn interest payments in exchange for providing capital and taking on varying levels of risk. 【1-774882】
+Fixed income is the world of lending money to governments and companies through bonds and debt products, where investors earn interest payments in exchange for providing capital and taking on varying levels of risk. 

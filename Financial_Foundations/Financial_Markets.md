@@ -1,12 +1,12 @@
 # Financial Markets Explained for Beginners
 
-This guide explains the concepts from Financial Markets.pdf using simple language, everyday examples, and analogies. Assume you know absolutely nothing about banking, financial markets, or investment banking. 【1-fd2101】
+This guide explains the concepts from Financial Markets.pdf using simple language, everyday examples, and analogies. Assume you know absolutely nothing about banking, financial markets, or investment banking. 
 
 ---
 
 # What Are Financial Markets?
 
-Financial markets are places where people and organizations buy, sell, borrow, lend, and invest money. 【1-fd2101】
+Financial markets are places where people and organizations buy, sell, borrow, lend, and invest money. 
 
 Think of financial markets as the world's largest marketplace.
 
@@ -28,7 +28,7 @@ People buy and sell:
 
 # Why Do Financial Markets Exist?
 
-Financial markets help move money from people who have excess money to people who need money. 【1-fd2101】
+Financial markets help move money from people who have excess money to people who need money. 
 
 ## Water Reservoir Analogy
 
@@ -46,7 +46,7 @@ Financial markets move money the same way.
 
 # Different Types of Banks
 
-The presentation introduces four major types of banks. 【1-fd2101】
+The presentation introduces four major types of banks. 
 
 ![EMBEDDEDIMAGE](placeholder-94)
 
@@ -54,14 +54,14 @@ The presentation introduces four major types of banks. 【1-fd2101】
 
 # 1. Central Banks
 
-Central banks control a nation's money supply and monetary policy. 【1-fd2101】
+Central banks control a nation's money supply and monetary policy. 
 
 Examples:
 
 - Federal Reserve (United States)
 - European Central Bank (Europe)
 
-【1-fd2101】
+
 
 ---
 
@@ -80,7 +80,7 @@ Central banks perform a similar role for entire countries.
 
 # 2. Retail Banks
 
-Retail banks serve individual consumers. 【1-fd2101】
+Retail banks serve individual consumers. 
 
 Examples of services:
 
@@ -90,7 +90,7 @@ Examples of services:
 - Mortgages
 - Debit cards
 
-【1-fd2101】
+
 
 ![EMBEDDEDIMAGE](placeholder-95)
 
@@ -114,7 +114,7 @@ Examples:
 
 # 3. Universal Banks
 
-Universal banks provide multiple types of banking services under one organization. 【1-fd2101】
+Universal banks provide multiple types of banking services under one organization. 
 
 Examples include:
 
@@ -122,7 +122,7 @@ Examples include:
 - Bank of America
 - HSBC
 
-【1-fd2101】
+
 
 ---
 
@@ -142,14 +142,14 @@ Universal banks combine multiple banking businesses under one company.
 
 # 4. Investment Banks
 
-Investment banks focus on large and complex financial transactions. 【1-fd2101】
+Investment banks focus on large and complex financial transactions. 
 
 Examples include:
 
 - Goldman Sachs
 - Morgan Stanley
 
-【1-fd2101】
+
 
 ---
 
@@ -168,7 +168,7 @@ An investment bank helps large clients such as:
 
 # How Banks Make Money
 
-Traditional banking is surprisingly simple. 【1-fd2101】
+Traditional banking is surprisingly simple. 
 
 ![EMBEDDEDIMAGE](placeholder-96)
 
@@ -262,7 +262,7 @@ Banks operate similarly.
 
 # What is Fractional Reserve Banking?
 
-Banks assume most customers will not withdraw all their money at once. 【1-fd2101】
+Banks assume most customers will not withdraw all their money at once. 
 
 They keep some cash available and invest or lend the remainder.
 
@@ -284,7 +284,7 @@ Banks make a similar assumption about deposits.
 
 # Interest Rates
 
-Interest is the price paid for using someone else's money. 【1-fd2101】
+Interest is the price paid for using someone else's money. 
 
 ![EMBEDDEDIMAGE](placeholder-97)
 
@@ -324,13 +324,13 @@ $1,060
 
 must be repaid.
 
-【1-fd2101】
+
 
 ---
 
 # Evolution of Banking
 
-Modern banks do much more than accept deposits and issue loans. 【1-fd2101】
+Modern banks do much more than accept deposits and issue loans. 
 
 ![EMBEDDEDIMAGE](placeholder-98)
 
@@ -357,7 +357,7 @@ Modern banking evolved in a similar way.
 
 # The 2008 Financial Crisis
 
-The presentation discusses factors that contributed to the crisis. 【1-fd2101】
+The presentation discusses factors that contributed to the crisis. 
 
 ![EMBEDDEDIMAGE](placeholder-99)
 
@@ -384,7 +384,7 @@ When problems became visible, losses spread throughout the financial system.
 
 # Monetary Policy
 
-Central banks influence economies through monetary policy. 【1-fd2101】
+Central banks influence economies through monetary policy. 
 
 ![EMBEDDEDIMAGE](placeholder-100)
 
@@ -414,7 +414,7 @@ Lower rates.
 
 # Inflation
 
-Inflation means prices increase over time. 【1-fd2101】
+Inflation means prices increase over time. 
 
 ![EMBEDDEDIMAGE](placeholder-101)
 
@@ -442,7 +442,7 @@ Your money buys less than before.
 
 # Why Do Central Banks Change Interest Rates?
 
-Central banks use interest rates to influence inflation. 【1-fd2101】
+Central banks use interest rates to influence inflation. 
 
 ---
 
@@ -486,7 +486,7 @@ Entire economies respond similarly.
 
 # Interest Rates and Exchange Rates
 
-Higher interest rates often attract foreign investment. 【1-fd2101】
+Higher interest rates often attract foreign investment. 
 
 ![EMBEDDEDIMAGE](placeholder-102)
 
@@ -516,7 +516,7 @@ Countries can experience a similar effect.
 
 # Quantitative Easing (QE)
 
-Quantitative Easing occurs when central banks create money electronically to purchase assets such as government bonds. 【1-fd2101】
+Quantitative Easing occurs when central banks create money electronically to purchase assets such as government bonds. 
 
 ![EMBEDDEDIMAGE](placeholder-103)
 
@@ -531,7 +531,7 @@ Goals include:
 - Encouraging spending
 - Supporting economic growth
 
-【1-fd2101】
+
 
 ---
 
@@ -547,7 +547,7 @@ QE attempts to inject energy into the economy.
 
 # Corporate Banking
 
-Corporate banking serves businesses rather than individuals. 【1-fd2101】
+Corporate banking serves businesses rather than individuals. 
 
 ![EMBEDDEDIMAGE](placeholder-104)
 
@@ -563,7 +563,7 @@ Services include:
 
 # Syndicated Loans
 
-A large loan provided by several banks working together. 【1-fd2101】
+A large loan provided by several banks working together. 
 
 ---
 
@@ -585,7 +585,7 @@ Each bank carries only part of the risk.
 
 # Letters of Credit
 
-A bank guarantees payment in a business transaction. 【1-fd2101】
+A bank guarantees payment in a business transaction. 
 
 ---
 
@@ -603,7 +603,7 @@ The bank stands behind the payment.
 
 # Private Banking and Wealth Management
 
-Designed for wealthy individuals with substantial assets. 【1-fd2101】
+Designed for wealthy individuals with substantial assets. 
 
 ![EMBEDDEDIMAGE](placeholder-105)
 
@@ -628,7 +628,7 @@ Private banking provides customized financial support.
 
 # Investment Banking Clients
 
-Investment banks primarily work with professional and institutional investors. 【1-fd2101】
+Investment banks primarily work with professional and institutional investors. 
 
 ![EMBEDDEDIMAGE](placeholder-106)
 
@@ -644,7 +644,7 @@ Examples include:
 
 # What Does Investment Banking Do?
 
-The presentation highlights several major services. 【1-fd2101】
+The presentation highlights several major services. 
 
 ![EMBEDDEDIMAGE](placeholder-107)
 
@@ -661,7 +661,7 @@ Examples include:
 
 # Mergers and Acquisitions (M&A)
 
-M&A involves companies combining or purchasing one another. 【1-fd2101】
+M&A involves companies combining or purchasing one another. 
 
 ![EMBEDDEDIMAGE](placeholder-108)
 
@@ -683,7 +683,7 @@ Companies merge for similar reasons.
 
 # Research and Advisory
 
-Banks provide research and recommendations to clients. 【1-fd2101】
+Banks provide research and recommendations to clients. 
 
 ![EMBEDDEDIMAGE](placeholder-109)
 
@@ -707,7 +707,7 @@ Research analysts perform a similar role for markets.
 
 # Capital Markets
 
-Capital markets help organizations raise money. 【1-fd2101】
+Capital markets help organizations raise money. 
 
 ![EMBEDDEDIMAGE](placeholder-110)
 
@@ -754,7 +754,7 @@ Investors trade among themselves.
 
 # Brokerage vs Market Making
 
-The presentation explains two important roles. 【1-fd2101】
+The presentation explains two important roles. 
 
 ![EMBEDDEDIMAGE](placeholder-111)
 
@@ -789,7 +789,7 @@ Market makers stock securities before traders need them.
 
 # Investment Banking Risks
 
-All investments involve risk. 【1-fd2101】
+All investments involve risk. 
 
 ![EMBEDDEDIMAGE](placeholder-112)
 
@@ -811,7 +811,7 @@ A software outage.
 
 # Market Risk
 
-Losses caused by price changes. 【1-fd2101】
+Losses caused by price changes. 
 
 ![EMBEDDEDIMAGE](placeholder-113)
 
@@ -846,7 +846,7 @@ You experience credit risk.
 
 # Diversification
 
-Diversification means spreading investments across multiple assets. 【1-fd2101】
+Diversification means spreading investments across multiple assets. 
 
 ---
 
@@ -868,7 +868,7 @@ Diversification works the same way.
 
 # Front Office, Middle Office, and Back Office
 
-Investment banks are often divided into three major areas. 【1-fd2101】
+Investment banks are often divided into three major areas. 
 
 ![EMBEDDEDIMAGE](placeholder-114)
 
@@ -928,7 +928,7 @@ Accounting and inventory staff.
 
 # The 24-Hour Banking Day
 
-Modern banking operates globally. 【1-fd2101】
+Modern banking operates globally. 
 
 ![EMBEDDEDIMAGE](placeholder-115)
 
@@ -953,7 +953,7 @@ Global financial centers operate in the same way.
 
 # Front Office Trading
 
-Front office trading can involve several functions. 【1-fd2101】
+Front office trading can involve several functions. 
 
 ![EMBEDDEDIMAGE](placeholder-116)
 
@@ -991,7 +991,7 @@ A consultant helping clients make decisions.
 
 # Asset Classes
 
-The presentation introduces major asset classes commonly traded by banks. 【1-fd2101】
+The presentation introduces major asset classes commonly traded by banks. 
 
 Examples include:
 
@@ -1002,7 +1002,7 @@ Examples include:
 - Cash and Money Markets
 - Real Estate
 
-【1-fd2101】
+
 
 ---
 
@@ -1053,4 +1053,4 @@ Asset classes work similarly.
 
 # One-Sentence Summary
 
-Financial markets connect people and institutions that need money with those who have money, while banks, investment firms, central banks, and financial products work together to move capital throughout the global economy. 【1-fd2101】
+Financial markets connect people and institutions that need money with those who have money, while banks, investment firms, central banks, and financial products work together to move capital throughout the global economy. 
